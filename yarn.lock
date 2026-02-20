@@ -1192,10 +1192,10 @@
     astring "~1.9.0"
     he "~1.2.0"
 
-"@lwc/wire-service@8.28.2":
-  version "8.28.2"
-  resolved "https://registry.yarnpkg.com/@lwc/wire-service/-/wire-service-8.28.2.tgz#4bfc9302b59b2c9d37e9c8c6f3183aa5a223c886"
-  integrity sha512-oq0lcnx2WwRCR8WzYW1thSbV4iWGRd2p5nBJQXWy26pfUVzv3UD/FOH5v+zAPRLgi27iPa0Ccbo8Qv88ih9wCA==
+"@lwc/wire-service@9.0.2":
+  version "9.0.2"
+  resolved "https://registry.yarnpkg.com/@lwc/wire-service/-/wire-service-9.0.2.tgz#dc0801456c375d72c73330198da3f217ededc332"
+  integrity sha512-2fvSA7jgFr2B4ZEmOd84gQe9uLiza61GTcHMX7dbc7uvDX6Y9/1DbUvB5ugcHuPKyKS0LucM2h6YcLl9XMqVrA==
 
 "@nicolo-ribaudo/eslint-scope-5-internals@5.1.1-v1":
   version "5.1.1-v1"
