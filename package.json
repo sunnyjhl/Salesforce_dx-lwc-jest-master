@@ -32,7 +32,7 @@
         "test": "jest"
     },
     "dependencies": {
-        "@lwc/compiler": "8.28.2",
+        "@lwc/compiler": "9.0.2",
         "@lwc/engine-dom": "8.28.2",
         "@lwc/engine-server": "8.28.2",
         "@lwc/jest-preset": "19.4.0",
